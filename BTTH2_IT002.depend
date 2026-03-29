@@ -1,0 +1,34 @@
+# depslib dependency file v1.0
+1774797737 source:d:\oop\btth2_it002\src\main.cpp
+	<iostream>
+	"GioPhutGiay.h"
+	"SoPhuc.h"
+	"PhanSo.h"
+	"NgayThangNam.h"
+
+1774749929 d:\oop\btth2_it002\include\ngaythangnam.h
+
+1774798110 source:d:\oop\btth2_it002\src\ngaythangnam.cpp
+	<iostream>
+	"NgayThangNam.h"
+
+1774749920 d:\oop\btth2_it002\include\phanso.h
+
+1774794357 source:d:\oop\btth2_it002\src\phanso.cpp
+	<iostream>
+	<numeric>
+	"PhanSo.h"
+
+1774796194 source:d:\oop\btth2_it002\src\giophutgiay.cpp
+	<iostream>
+	"GioPhutGiay.h"
+
+1774749926 d:\oop\btth2_it002\include\giophutgiay.h
+
+1774794355 source:d:\oop\btth2_it002\src\sophuc.cpp
+	<iostream>
+	<cmath>
+	"SoPhuc.h"
+
+1774749923 d:\oop\btth2_it002\include\sophuc.h
+
